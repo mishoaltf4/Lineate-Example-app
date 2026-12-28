@@ -1,0 +1,7 @@
+node_modules/
+dist/
+coverage/
+.env
+server/src/generated/
+*.log
+.claude/
